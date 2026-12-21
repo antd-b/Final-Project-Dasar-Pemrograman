@@ -1,0 +1,30 @@
+Semen|Semen Gresik 40kg|Semen portland untuk konstruksi umum, kemasan 40 kg|58000
+Semen|Semen Gresik 50kg|Semen portland untuk konstruksi umum, kemasan 50 kg|68000
+Semen|Semen Tiga Roda 40kg|Semen portland tipe PCC, kemasan 40 kg|57000
+Semen|Semen Holcim 50kg|Semen portland komposit, kemasan 50 kg|70000
+Semen|Semen Instan MU-301 40kg|Semen instan untuk pasangan bata dan plesteran|95000
+Semen|Semen Putih 5kg|Semen putih untuk nat dan finishing dekoratif|35000
+Cat|Dulux Catylac Putih 5kg|Cat tembok interior warna putih, kemasan 5 kg|165000
+Cat|Dulux Weathershield 2.5L|Cat tembok eksterior tahan cuaca, kemasan 2.5 liter|245000
+Cat|Nippon Vinilex 5kg|Cat tembok interior ekonomis, kemasan 5 kg|120000
+Cat|Avian Avitex 5kg|Cat tembok interior daya tutup tinggi, kemasan 5 kg|135000
+Cat|Cat Kayu dan Besi Avian 1kg|Cat sintetis untuk kayu dan besi, kemasan 1 kg|68000
+Cat|Pylox Pilox Cat Semprot 300cc|Cat semprot serbaguna aneka warna|42000
+Keramik|Keramik Lantai Platinum 40x40|Keramik lantai polos 40x40 cm, per dus isi 6 pcs|85000
+Keramik|Keramik Lantai Roman 60x60|Keramik lantai glossy 60x60 cm, per dus isi 4 pcs|165000
+Keramik|Keramik Dinding Mulia 25x40|Keramik dinding motif, per dus isi 11 pcs|110000
+Keramik|Granit Tile Indogress 60x60|Granit tile polished 60x60 cm, per dus isi 4 pcs|245000
+Keramik|Keramik Kamar Mandi 30x30|Keramik anti slip 30x30 cm, per dus isi 11 pcs|78000
+Keramik|Nat Keramik Sika 1kg|Bahan nat pengisi sela keramik, kemasan 1 kg|18000
+Sanitasi|Kloset Duduk American Standard|Kloset duduk keramik putih lengkap dengan tangki|1250000
+Sanitasi|Kloset Jongkok Ina|Kloset jongkok keramik putih|185000
+Sanitasi|Wastafel Toto Gantung|Wastafel keramik gantung putih|450000
+Sanitasi|Kran Air Onda Tembok|Kran air tembok bahan kuningan 1/2 inch|45000
+Sanitasi|Pipa PVC Rucika 3 inch|Pipa PVC tipe AW panjang 4 meter|98000
+Sanitasi|Shower Set Mandi Stainless|Shower set kamar mandi lengkap dengan selang|175000
+Elektronik|Lampu LED Philips 9W|Lampu LED bohlam 9 watt cahaya putih|28000
+Elektronik|Kabel Eterna NYM 2x1.5mm|Kabel listrik NYM 2x1.5 mm, per roll 50 meter|520000
+Elektronik|Saklar Tunggal Broco|Saklar tunggal engkel, warna putih|15000
+Elektronik|Stop Kontak Panasonic|Stop kontak tunggal, warna putih|18000
+Elektronik|MCB Schneider 10A|Miniature circuit breaker 1 fasa 10 ampere|65000
+Elektronik|Fitting Lampu Gantung E27|Fitting lampu gantung dengan kabel 1 meter|12000
