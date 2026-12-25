@@ -1,30 +1,100 @@
+Semen|Mortar Instan MU-200 40kg|Mortar instan untuk pasangan bata, kemasan 40 kg|85000
+Semen|Mortar Instan MU-301 40kg|Mortar instan untuk plesteran dinding, kemasan 40 kg|95000
+Semen|Mortar Perekat Keramik 25kg|Mortar perekat keramik dan granit tile, kemasan 25 kg|120000
+Semen|Mortar Plester Halus 40kg|Mortar plester halus untuk finishing dinding, kemasan 40 kg|90000
+Semen|Semen Bosowa 40kg|Semen portland komposit untuk konstruksi umum, kemasan 40 kg|55000
+Semen|Semen Bosowa 50kg|Semen portland komposit untuk konstruksi umum, kemasan 50 kg|66000
+Semen|Semen Conch 40kg|Semen portland tipe PCC untuk bangunan, kemasan 40 kg|57000
+Semen|Semen Conch 50kg|Semen portland tipe PCC untuk bangunan, kemasan 50 kg|68000
 Semen|Semen Gresik 40kg|Semen portland untuk konstruksi umum, kemasan 40 kg|58000
-Semen|Semen Gresik 50kg|Semen portland untuk konstruksi umum, kemasan 50 kg|68000
-Semen|Semen Tiga Roda 40kg|Semen portland tipe PCC, kemasan 40 kg|57000
+Semen|Semen Gresik 50kg|Semen portland untuk konstruksi umum, kemasan 50 kg|69000
+Semen|Semen Holcim 40kg|Semen portland komposit, kemasan 40 kg|59000
 Semen|Semen Holcim 50kg|Semen portland komposit, kemasan 50 kg|70000
-Semen|Semen Instan MU-301 40kg|Semen instan untuk pasangan bata dan plesteran|95000
-Semen|Semen Putih 5kg|Semen putih untuk nat dan finishing dekoratif|35000
-Cat|Dulux Catylac Putih 5kg|Cat tembok interior warna putih, kemasan 5 kg|165000
-Cat|Dulux Weathershield 2.5L|Cat tembok eksterior tahan cuaca, kemasan 2.5 liter|245000
-Cat|Nippon Vinilex 5kg|Cat tembok interior ekonomis, kemasan 5 kg|120000
-Cat|Avian Avitex 5kg|Cat tembok interior daya tutup tinggi, kemasan 5 kg|135000
-Cat|Cat Kayu dan Besi Avian 1kg|Cat sintetis untuk kayu dan besi, kemasan 1 kg|68000
-Cat|Pylox Pilox Cat Semprot 300cc|Cat semprot serbaguna aneka warna|42000
+Semen|Semen Merah Putih 40kg|Semen portland komposit untuk pondasi dan cor, kemasan 40 kg|56000
+Semen|Semen Merah Putih 50kg|Semen portland komposit untuk pondasi dan cor, kemasan 50 kg|67000
+Semen|Semen Padang 40kg|Semen portland tipe PCC, kemasan 40 kg|57000
+Semen|Semen Padang 50kg|Semen portland tipe PCC, kemasan 50 kg|68000
+Semen|Semen Putih Tiga Roda 40kg|Semen putih untuk nat dan finishing dekoratif, kemasan 40 kg|260000
+Semen|Semen Putih Tiga Roda 5kg|Semen putih untuk nat dan finishing dekoratif, kemasan 5 kg|38000
+Semen|Semen Tiga Roda 40kg|Semen portland tipe PCC, kemasan 40 kg|57000
+Semen|Semen Tiga Roda 50kg|Semen portland tipe PCC, kemasan 50 kg|68000
+Cat|Cat Besi Avian 1kg|Cat sintetis untuk besi dan logam, kemasan 1 kg|68000
+Cat|Cat Besi Nippon 1kg|Cat sintetis anti karat untuk besi, kemasan 1 kg|72000
+Cat|Cat Kayu Avian 1kg|Cat sintetis untuk kayu, kemasan 1 kg|66000
+Cat|Cat Kayu Mowilex 1kg|Cat kayu dan besi doff dan glossy, kemasan 1 kg|70000
+Cat|Cat Lantai Epoxy Jotun 4kg|Cat lantai epoxy tahan gesekan untuk garasi, kemasan 4 kg|480000
+Cat|Cat Marka Jalan Putih 4kg|Cat marka jalan warna putih tahan cuaca, kemasan 4 kg|185000
+Cat|Cat Plafon Avitex 5kg|Cat plafon warna putih daya sebar tinggi, kemasan 5 kg|105000
+Cat|Cat Plafon Vinilex 5kg|Cat plafon interior warna putih, kemasan 5 kg|98000
+Cat|Cat Semprot Diton 300cc|Cat semprot serbaguna aneka warna, kemasan 300 cc|38000
+Cat|Cat Semprot Pylox 300cc|Cat semprot serbaguna aneka warna, kemasan 300 cc|42000
+Cat|Cat Tembok Avitex 5kg|Cat tembok interior daya tutup tinggi, kemasan 5 kg|135000
+Cat|Cat Tembok Catylac 5kg|Cat tembok interior warna putih, kemasan 5 kg|165000
+Cat|Cat Tembok Mowilex 5kg|Cat tembok interior mudah dibersihkan, kemasan 5 kg|175000
+Cat|Cat Tembok No Drop 5kg|Cat tembok eksterior anti air dan jamur, kemasan 5 kg|230000
+Cat|Cat Tembok Pentalite 5kg|Cat tembok interior daya tutup baik, kemasan 5 kg|150000
+Cat|Cat Tembok Vinilex 5kg|Cat tembok interior ekonomis, kemasan 5 kg|120000
+Cat|Cat Tembok Weathershield 2.5L|Cat tembok eksterior tahan cuaca, kemasan 2.5 liter|245000
+Cat|Plamir Tembok 5kg|Plamir dasar tembok sebelum pengecatan, kemasan 5 kg|85000
+Cat|Thinner A Special 1L|Pengencer cat sintetis dan pembersih kuas, kemasan 1 liter|28000
+Cat|Waterproofing Aquaproof 4kg|Pelapis anti bocor untuk dak dan kamar mandi, kemasan 4 kg|310000
+Keramik|Granit Tile Doff 60x60|Granit tile doff 60x60 cm, per dus isi 4 pcs|235000
+Keramik|Granit Tile Polished 60x60|Granit tile polished 60x60 cm, per dus isi 4 pcs|245000
+Keramik|Keramik Dinding Dapur 25x40|Keramik dinding dapur anti noda, per dus isi 11 pcs|115000
+Keramik|Keramik Dinding Motif 25x40|Keramik dinding motif, per dus isi 11 pcs|110000
+Keramik|Keramik Dinding Putih 25x40|Keramik dinding polos putih, per dus isi 11 pcs|95000
+Keramik|Keramik Kamar Mandi 30x30|Keramik anti slip 30x30 cm, per dus isi 11 pcs|78000
+Keramik|Keramik Lantai Kasar 30x30|Keramik lantai permukaan kasar anti slip, per dus isi 11 pcs|82000
+Keramik|Keramik Lantai Motif 40x40|Keramik lantai motif, per dus isi 6 pcs|88000
 Keramik|Keramik Lantai Platinum 40x40|Keramik lantai polos 40x40 cm, per dus isi 6 pcs|85000
 Keramik|Keramik Lantai Roman 60x60|Keramik lantai glossy 60x60 cm, per dus isi 4 pcs|165000
-Keramik|Keramik Dinding Mulia 25x40|Keramik dinding motif, per dus isi 11 pcs|110000
-Keramik|Granit Tile Indogress 60x60|Granit tile polished 60x60 cm, per dus isi 4 pcs|245000
-Keramik|Keramik Kamar Mandi 30x30|Keramik anti slip 30x30 cm, per dus isi 11 pcs|78000
+Keramik|Keramik Lantai Teras 30x30|Keramik lantai teras kasar, per dus isi 11 pcs|75000
+Keramik|Keramik Plint 10x40|Keramik plint pelapis bawah dinding, per dus isi 20 pcs|65000
+Keramik|Keramik Plint 10x60|Keramik plint pelapis bawah dinding, per dus isi 15 pcs|72000
+Keramik|Keramik Tangga 30x30|Keramik tangga dengan alur anti slip, per dus isi 11 pcs|90000
+Keramik|Keramik Teras Kasar 40x40|Keramik teras permukaan kasar, per dus isi 6 pcs|92000
+Keramik|Nat Keramik Mapei 1kg|Bahan nat pengisi sela keramik, kemasan 1 kg|22000
 Keramik|Nat Keramik Sika 1kg|Bahan nat pengisi sela keramik, kemasan 1 kg|18000
-Sanitasi|Kloset Duduk American Standard|Kloset duduk keramik putih lengkap dengan tangki|1250000
+Keramik|Perekat Keramik Sika 25kg|Perekat keramik tipis, kemasan 25 kg|125000
+Keramik|Spacer Keramik 2mm|Pengatur jarak nat keramik 2 mm, isi 100 pcs|15000
+Keramik|Spacer Keramik 3mm|Pengatur jarak nat keramik 3 mm, isi 100 pcs|16000
+Sanitasi|Floor Drain Stainless 10cm|Saringan lantai stainless untuk kamar mandi, ukuran 10 cm|35000
+Sanitasi|Kloset Duduk Ina|Kloset duduk keramik putih lengkap dengan tangki|1150000
+Sanitasi|Kloset Duduk Toto|Kloset duduk keramik putih hemat air lengkap dengan tangki|1850000
 Sanitasi|Kloset Jongkok Ina|Kloset jongkok keramik putih|185000
-Sanitasi|Wastafel Toto Gantung|Wastafel keramik gantung putih|450000
-Sanitasi|Kran Air Onda Tembok|Kran air tembok bahan kuningan 1/2 inch|45000
+Sanitasi|Kloset Jongkok Toto|Kloset jongkok keramik putih dengan sistem sifon|285000
+Sanitasi|Kran Air Onda 1/2 inch|Kran air tembok bahan kuningan 1/2 inch|45000
+Sanitasi|Kran Taman Kuningan 1/2 inch|Kran taman kuningan dengan pegangan putar|55000
+Sanitasi|Kran Wastafel Onda|Kran wastafel tunggal bahan kuningan krom|95000
+Sanitasi|Pipa PVC Rucika 1/2 inch|Pipa PVC tipe AW panjang 4 meter|42000
 Sanitasi|Pipa PVC Rucika 3 inch|Pipa PVC tipe AW panjang 4 meter|98000
+Sanitasi|Pipa PVC Rucika 3/4 inch|Pipa PVC tipe AW panjang 4 meter|55000
+Sanitasi|Pipa PVC Rucika 4 inch|Pipa PVC tipe AW panjang 4 meter|135000
+Sanitasi|Selang Shower Stainless 1.5m|Selang shower fleksibel stainless, panjang 1.5 meter|45000
+Sanitasi|Septic Tank Biofil BF-1|Septic tank biofil kapasitas untuk 4 sampai 6 orang|2450000
 Sanitasi|Shower Set Mandi Stainless|Shower set kamar mandi lengkap dengan selang|175000
-Elektronik|Lampu LED Philips 9W|Lampu LED bohlam 9 watt cahaya putih|28000
-Elektronik|Kabel Eterna NYM 2x1.5mm|Kabel listrik NYM 2x1.5 mm, per roll 50 meter|520000
-Elektronik|Saklar Tunggal Broco|Saklar tunggal engkel, warna putih|15000
-Elektronik|Stop Kontak Panasonic|Stop kontak tunggal, warna putih|18000
-Elektronik|MCB Schneider 10A|Miniature circuit breaker 1 fasa 10 ampere|65000
+Sanitasi|Tangki Air Penguin 1000L|Tangki air plastik kapasitas 1000 liter|1650000
+Sanitasi|Tangki Air Penguin 500L|Tangki air plastik kapasitas 500 liter|950000
+Sanitasi|Wastafel Gantung Ina|Wastafel keramik gantung putih|385000
+Sanitasi|Wastafel Gantung Toto|Wastafel keramik gantung putih dengan lubang kran|650000
+Sanitasi|Wastafel Pedestal Ina|Wastafel keramik berkaki putih|595000
 Elektronik|Fitting Lampu Gantung E27|Fitting lampu gantung dengan kabel 1 meter|12000
+Elektronik|Isolasi Listrik Nitto|Isolasi listrik PVC tahan panas, panjang 10 meter|8000
+Elektronik|Kabel Eterna NYA 1.5mm|Kabel instalasi NYA 1.5 mm, per roll 50 meter|420000
+Elektronik|Kabel Eterna NYM 2x1.5mm|Kabel listrik NYM 2x1.5 mm, per roll 50 meter|520000
+Elektronik|Kabel Eterna NYM 3x2.5mm|Kabel listrik NYM 3x2.5 mm, per roll 50 meter|985000
+Elektronik|Kabel Supreme NYM 2x1.5mm|Kabel listrik NYM 2x1.5 mm, per roll 50 meter|535000
+Elektronik|Kipas Angin Dinding Maspion|Kipas angin dinding 16 inch dengan 3 kecepatan|285000
+Elektronik|Lampu Downlight LED 7W|Lampu downlight LED tanam 7 watt cahaya putih|45000
+Elektronik|Lampu LED Panasonic 12W|Lampu LED bohlam 12 watt cahaya putih|38000
+Elektronik|Lampu LED Philips 14W|Lampu LED bohlam 14 watt cahaya putih|42000
+Elektronik|Lampu LED Philips 9W|Lampu LED bohlam 9 watt cahaya putih|28000
+Elektronik|MCB Schneider 10A|Miniature circuit breaker 1 fasa 10 ampere|65000
+Elektronik|MCB Schneider 16A|Miniature circuit breaker 1 fasa 16 ampere|68000
+Elektronik|MCB Schneider 6A|Miniature circuit breaker 1 fasa 6 ampere|62000
+Elektronik|Saklar Ganda Broco|Saklar ganda engkel warna putih|22000
+Elektronik|Saklar Tunggal Broco|Saklar tunggal engkel warna putih|15000
+Elektronik|Steker Broco Tunggal|Steker tunggal dengan kabel penghubung warna putih|9000
+Elektronik|Stop Kontak Arde 4 Lubang|Stop kontak 4 lubang dengan grounding|35000
+Elektronik|Stop Kontak Broco|Stop kontak tunggal warna putih|18000
+Elektronik|Terminal Kabel 4 Lubang 3m|Terminal listrik 4 lubang dengan kabel 3 meter|65000
